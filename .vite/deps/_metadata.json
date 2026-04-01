@@ -1,0 +1,55 @@
+{
+  "hash": "a7da9501",
+  "configHash": "6790a828",
+  "lockfileHash": "d4091d3c",
+  "browserHash": "e1021b5c",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "dfb78013",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "8af9ed22",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "e7982d46",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "64576d1f",
+      "needsInterop": true
+    },
+    "groq-sdk": {
+      "src": "../../node_modules/groq-sdk/index.mjs",
+      "file": "groq-sdk.js",
+      "fileHash": "262672dc",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "02196e8e",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-ZMF4ZWXA": {
+      "file": "chunk-ZMF4ZWXA.js"
+    },
+    "chunk-3SOFIYQK": {
+      "file": "chunk-3SOFIYQK.js"
+    },
+    "chunk-HKJ2B2AA": {
+      "file": "chunk-HKJ2B2AA.js"
+    }
+  }
+}
